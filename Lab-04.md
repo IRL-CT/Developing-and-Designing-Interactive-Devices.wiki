@@ -1,3 +1,5 @@
+# PreLab4
+
 For the upcoming labs, we will be building paper displays inspired by [Isaac Blankensmith](http://www.isaacblankensmith.com/) and [Smooth Technology's](https://smooth.technology) [Paper Signals](https://experiments.withgoogle.com/paper-signals) project (Lab 4) or building a paper jack in a box (Lab 5). W
 
 1. CATCHING UP ON UNDERSTANDING: If you are confused on the following topics, you can read [Scherz and Monk](http://www.engineeringbookspdf.com/practical-electronics-inventors-fourth-edition-paul-scherz-simon-monk/)'s excellent textbook which can give you more background.
@@ -32,7 +34,6 @@ Sensors Ch 6
 Digital Electronics Ch 12
 
 * Analog Digital Interfacing Ch 12.9
-# PreLab4
 
 * Displays Ch 12.10
 
