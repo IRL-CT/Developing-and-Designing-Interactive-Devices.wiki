@@ -1,6 +1,7 @@
 # Pre Lab
 
-If you Don't have all your parts you will be doing Alt Lab 5. This is a combination of labs 4 + 5.
+If you don't have all your parts you will be doing Alt Lab 5. That is a combination of labs 4 + 5.
+
 ## Surface Mounting
 Before lab:
 - Take index of your parts. If things are missing order them ASAP
