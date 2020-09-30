@@ -1,6 +1,6 @@
-# Chatbot
+# GreetingBot
 
-In this lab, we will use a Raspberry Pi to create a ListeningBot! 
+In this lab, we will use a Raspberry Pi to create a GreetingBot! 
 
 
 
@@ -251,9 +251,11 @@ Change the ``HelloArduino.py`` program to take in inputs from the user to have t
 
 Program a simple application that understands different basic greetings (for example, Yo!, Good morning! And Good afternoon!) and responds either visibly, physically or auditorially in kind!
 
+You are free to adapt this assignment to have the agent respond to any other set of vocabulary for any other purpose.
+
 *** Record someone trying out your design ***
 
-Using a phone or other video device, record someone trying out your ChatBot. (This does not need to be an advertisement for your ChatBot; it is okay if the person is confused or asks questions or doesn't like it. We like the drama. Do not record someone using the default ChatBot.) Post the video to your README.md page!
+Using a phone or other video device, record someone trying out your GreetingBot. (This does not need to be an advertisement for your ChatBot; it is okay if the person is confused or asks questions or doesn't like it. We like the drama. Do not record someone using the default ChatBot.) Post the video to your README.md page!
 
 *** Submit your code to Github ***
 
