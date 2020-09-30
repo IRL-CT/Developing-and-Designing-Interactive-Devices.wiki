@@ -169,7 +169,14 @@ Adapt the scripts so that they say what you want them to say.
 
 Now try the shellscripts in the ``speechToText`` directory. 
 
-These scripts use a program called [``vosk``](https://alphacephei.com/vosk/).  
+These scripts use a program called [``vosk``](https://alphacephei.com/vosk/) to recognize numbers. 
+
+**How do we use ``vosk`` to recognize words and phrases?*** 
+
+**Include the output of vosk recognizing phrases you taught it to look for.**
+
+**Include the listing for a shell script and model files that you use to get vosk to recognize these phrases.**
+
 
 ### Experimenting with Linux processes
 
