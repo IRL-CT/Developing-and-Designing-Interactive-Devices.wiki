@@ -129,7 +129,7 @@ On the Mac, please install XQuartz.
 On the PC, please install XMing.
 
 To enable XWindows to open with the Pi, we need to log into the Pi with the -X flag to enable xwindows forwarding:
-
+```shell
 $ ssh -X pi@ixe00.local
 pi@ixe00.local's password: 
 Linux ixe00 4.19.66-v7+ #1253 SMP Thu Aug 15 11:49:46 BST 2019 armv7l
@@ -142,22 +142,22 @@ Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
 permitted by applicable law.
 Last login: Thu Jul 30 17:50:45 2020 from fe80::480:f9c8:6452:925e%wlan0
 pi@ixe00:~ $ xeyes
-
+```
 Here, we test out the Xwindows using the Xeyes program. Use Ctrl-C afterwards to end the program.
 
 Look in the RPi image and see where things are at. In specific, see if you can find:
 
-The Arduino sketchbook
-Banana.jpg
-Wormy.py
+``The Arduino sketchbook``
+``Banana.jpg``
+``Wormy.py``
 
 ### Try some Python code on the Pi
 
 We will be using Python in future modules, so try running some of the sample python code in python_games:
 
-wormy.py
-catanimation.py
-tetromino.py
+``wormy.py``
+``catanimation.py``
+``tetromino.py``
 
 Take a look at the code in the python file, using ``cat``, or ``nano``.
 
@@ -165,7 +165,7 @@ Take a look at the code in the python file, using ``cat``, or ``nano``.
 
 
 Try running multiple programs at the same time using the ‘&’ to make each process a background process:
-```
+```shell
 pi@ixe00:~ $ cd python_games/
 pi@ixe00:~/python_games $ python wormy.py &
 [1] 2851
@@ -174,7 +174,7 @@ pi@ixe00:~/python_games $ python drawing.py &
 pi@ixe00:~/python_games $ 
 ```
 Make the last background process a foreground process with ‘fg’”
-```
+```shell
 pi@ixe00:~/python_games $ python drawing.py &
 [1] 2879
 pi@ixe00:~/python_games $ fg
@@ -185,7 +185,7 @@ One a process is in the foreground, it is possible to end it by typing Ctrl-c.
 
 Sometimes, we want to push a process to the background after we’ve started it. Here is how to do that:
 
-```
+```shell
 pi@ixe00:~/python_games $ python drawing.py
 ^Z
 [1]+  Stopped                 python drawing.py
@@ -196,7 +196,7 @@ pi@ixe00:~/python_games $
 
 Also, it is possible to kill background processes through their process ids. We highlight where you can look for that process id:
 
-```
+```shell
 pi@ixe00:~/python_games $ python drawing.py &
 [1] 2894
 pi@ixe00:~/python_games $ ps -x
@@ -219,19 +219,18 @@ pi@ixe00:~/python_games $
 
 Connect your Arduino board to your RPi using a short USB cable.
 Now, on the RPi, run the Arduino program:
+
+```shell
 pi@ixe00:~ $ arduino
+```
 
 Use the Arduino IDE to flash Blink onto the Arduino. Don’t forget to set the port!
-
-
-
-
 
 Now, try adding a sensor and checking that you can read the value on the RPi using the Serial Monitor.
 
 ### Hello Pi, Hello Arduino
 
-With your Pi and Arduino, try out the helloPi and helloArduino sketches. Tweak them to make them do something new.
+With your Pi and Arduino, try out the ``helloPi`` and ``helloArduino`` sketches. Tweak them to make them do something new.
 
 ``HelloPi.ino`` sets up the Arduino to say hello to the Pi repeatedly. 
 ``HelloPi.py`` echos the Arduino’s message to the console in text form.
@@ -252,9 +251,11 @@ Change the ``HelloArduino.py`` program to take in inputs from the user to have t
 
 Program a simple application that understands different basic greetings (for example, Yo!, Good morning! And Good afternoon!) and responds either visibly, physically or auditorially in kind!
 
-### Record someone trying out *your agent*
+*** Record someone trying out your design ***
 
 Using a phone or other video device, record someone trying out your ChatBot. (This does not need to be an advertisement for your ChatBot; it is okay if the person is confused or asks questions or doesn't like it. We like the drama. Do not record someone using the default ChatBot.) Post the video to your README.md page!
+
+*** Submit your code to Github ***
 
 ### Submitting the Code <--Paridhi, can you edit this?
 This project is going to be the submission of this week. You will need to upload the changes you made on the Pi to the GitHub page. To do that you need to follow three simple steps: Stage => Commit => Push! 
