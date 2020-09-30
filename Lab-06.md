@@ -12,7 +12,7 @@ In this lab, we will use a Raspberry Pi to create a ListeningBot!
 
 * Use [Etcher](https://www.balena.io/etcher/) to flash this image to your microSD card.
 
-* In the Boot image of the new disk, create a file called [wpa_supplicant.conf] (https://www.raspberrypi.org/documentation/configuration/wireless/headless.md) with the following information:
+* In the Boot image of the new disk, create a file called [wpa_supplicant.conf](https://www.raspberrypi.org/documentation/configuration/wireless/headless.md) with the following information:
 
 ```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
