@@ -153,13 +153,23 @@ Look in the RPi image and see where things are at. In specific, see if you can f
 
 ### Try some Python code on the Pi
 
-We will be using Python in future modules, so try running some of the sample python code in python_games:
+We will be using Python in future modules, so try running some of the sample python code in ``python_games``:
 
 ``wormy.py``
 ``catanimation.py``
 ``tetromino.py``
 
 Take a look at the code in the python file, using ``cat``, or ``nano``.
+
+Also try the shellscripts in the ``textToSpeech`` directory.
+
+** How do you know what the shell script is doing? **
+
+Adapt the scripts so that they say what you want them to say.
+
+Now try the shellscripts in the ``speechToText`` directory. 
+
+These scripts use a program called [``vosk``](https://alphacephei.com/vosk/).  
 
 ### Experimenting with Linux processes
 
