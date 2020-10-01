@@ -14,7 +14,7 @@ For this week’s lab, you will design and build an autonomous device that incor
 
 * Physical Fabrication
 * Actuation
-* Sensing/Input
+* *Sensing/Input*
 * Timing
 * Sound
 
