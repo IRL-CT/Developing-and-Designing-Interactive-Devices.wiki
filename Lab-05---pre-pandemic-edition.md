@@ -5,6 +5,14 @@
 For this week’s lab, we will be building a Jack in the box; this is a project inspired by the known toy. We will use this lab to help you to experiment with digital fabrication tools. The methods that will be used are 3D printing and laser cutting.
 [Video of similar box](https://www.youtube.com/watch?v=Z70TRaKqUbs)
 
+Actually, you can build any device that incorporates:
+
+* Physical Fabrication
+* Actuation
+* *Sensing/Input*
+* Timing
+* Sound
+
 ## In the report
 See the bottom of the report for instructions.
 
