@@ -40,9 +40,9 @@ We will [ssh](https://en.wikipedia.org/wiki/Secure_Shell) into the system so tha
 
 * Make sure your computer/laptop is on the same network as the RPi is on.
 
-* Using [Fing](https://www.fing.com) or equivalent program to scan the local wireless network for the Pi.
+* Using [Fing](https://www.fing.com) or equivalent program to scan the local wireless network for the Pi. (Sometimes it takes a few minutes for the device to show up on the network.) 
 
-* Record the IP address for the RPi. 
+* Record the IP address and the MAC address for the RPi. 
 
 
 In the following section, we will refer to your IP address with the name `$Address`. Whenever you see this, replace the text (`$Address`) with the IP address you found on Fing.
