@@ -122,7 +122,7 @@ Write it down somewhere, because we don't know how to recover lost passwords on 
 ## Explore the RPi
 
 ### Enable X Windows
-We will want to enable X windows usage on the Raspberry Pi.
+We will want to enable X windows usage on the Raspberry Pi. (Should this not work see below for instructions on how to use VNC)
 
 On the Mac, please install XQuartz.
 
@@ -150,6 +150,11 @@ Look in the RPi image and see where things are at. In specific, see if you can f
 ``The Arduino sketchbook``
 ``Banana.jpg``
 ``Wormy.py``
+
+### Using VNC
+Another way to connect to your IxE is using VNC (Virtual Network Computing). It essentially is remote login. The easiest client to use is [VNC Connect](https://www.realvnc.com/en/connect/download/viewer/). Download and install it. Once that's done type the IP address of the IxE in the text-box at the top. After that a login window should appear, use your normal logins (originally: Account=pi, Password=raspberry).
+
+At that point the normal RPI desktop should appear and you can start and stop programs from here. Including Arduino, and terminals to run python programs.
 
 ### Try some Python code on the Pi
 
