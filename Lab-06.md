@@ -42,7 +42,9 @@ We will [ssh](https://en.wikipedia.org/wiki/Secure_Shell) into the system so tha
 
 * Using [Fing](https://www.fing.com) or equivalent program to scan the local wireless network for the Pi. (Sometimes it takes a few minutes for the device to show up on the network.) 
 
-* Record the IP address and the MAC address for the RPi. 
+**Record the IP address and the MAC address for the RPi. ** 
+
+SUGGESTION : ASK STUDENTS TO RECORD IT IN THEIR REPOS. ( FOR FUTURE REFERENCE ) - INCLUDE SCREENSHOT OF LOGGING-IN PROCESS.
 
 
 In the following section, we will refer to your IP address with the name `$Address`. Whenever you see this, replace the text (`$Address`) with the IP address you found on Fing.
@@ -152,9 +154,17 @@ Look in the RPi image and see where things are at. In specific, see if you can f
 ``Wormy.py``
 
 ### Using VNC
-Another way to connect to your IxE is using VNC (Virtual Network Computing). It essentially is remote login. The easiest client to use is [VNC Connect](https://www.realvnc.com/en/connect/download/viewer/). Download and install it. Once that's done type the IP address of the IxE in the text-box at the top. After that a login window should appear, use your normal logins (originally: Account=pi, Password=raspberry).
+Another way to connect to your IxE is using VNC (Virtual Network Computing). It essentially is remote login. The easiest client to use is [VNC Connect](https://www.realvnc.com/en/connect/download/viewer/). Download and install it. Once that's done type the IP address of the IxE in the text-box at the top. 
+![](images/VNC1.png)
 
-At that point the normal RPI desktop should appear and you can start and stop programs from here. Including Arduino, and terminals to run python programs.
+After that a login window should appear, use your normal logins (originally: Account=pi, Password=raspberry).
+![](images/VNC2.png)
+
+At that point the normal RPI desktop should appear and you can start and stop programs from here. 
+
+
+![](images/VNC3.png)
+Including Arduino, and terminals to run python programs.
 
 ### Try some Python code on the Pi
 
