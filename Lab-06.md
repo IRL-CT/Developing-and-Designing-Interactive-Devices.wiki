@@ -165,6 +165,14 @@ At that point the normal RPI desktop should appear and you can start and stop pr
 
 ![](images/VNC3.png)
 Including Arduino, and terminals to run python programs.
+The image below shows where to find the terminal and how to run one of the object recognition examples. Make sure to plug your camera if you try this. 
+![](images/VNC3.png)
+
+For easy copy and paste:
+```shell
+cd pi-object-detection/
+./test_object_detection.sh 
+```
 
 ### Try some Python code on the Pi
 
