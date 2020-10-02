@@ -125,7 +125,7 @@ wlan0     IEEE 802.11  ESSID:"The House"
 ## Connecting to RedRover
 You can get your Pi working on Cornell's `RedRover` network by:
 
-### Registering your Pi's MAC address to your Cornel account at: [https://dnsdb.cit.cornell.edu/dnsdb-cgi/mycomputers.cgi](https://dnsdb.cit.cornell.edu/dnsdb-cgi/mycomputers.cgi)
+### Registering your Pi's MAC address to your Cornell account at: [https://dnsdb.cit.cornell.edu/dnsdb-cgi/mycomputers.cgi](https://dnsdb.cit.cornell.edu/dnsdb-cgi/mycomputers.cgi)
 
 You can find your MAC address using the spreadsheet (IXE_IP_MAC_HOSTNAME) we provided on the class Slack. The MAC address is associated with you ixe hostname in the form ixe[00] where [00] are your numbers.
 
