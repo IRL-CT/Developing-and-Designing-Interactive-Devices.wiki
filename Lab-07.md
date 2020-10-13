@@ -93,7 +93,7 @@ From a remote browser, check to make sure your webserver is working.
 
 For this exercise, we will set up and run HelloYou the basic Interaction Engine. This is like HelloWorld, but is called HelloYou because it is designed to be interactive and to connect actions and responses across distance.
 
-[insert image]
+![](https://github.com/FAR-Lab/Developing-and-Designing-Interactive-Devices/blob/2020Fall/images/IxE_Explanation_python.gif?raw=true)
 
 HelloYou has 3 parts:
 1. The Arduino sketch, 'helloYou.ino' that is installed and runs on the Arduino.
