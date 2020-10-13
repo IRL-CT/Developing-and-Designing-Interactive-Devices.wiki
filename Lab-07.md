@@ -44,12 +44,12 @@ $ lynx http://cornell.edu
 ```
 We can also use X windows to view the internet in a more familiar way:
 
-Epiphany browser: ``` $ sudo apt install epiphany```
-Midori browser: ```$ sudo apt install midori```
+Epiphany browser: ` $ sudo apt install epiphany`
+Midori browser: `$ sudo apt install midori`
 Which one did you like more? Uninstall the other one!
 ```
-$ sudo apt install [package that you did not prefer]
-moo
+$ sudo apt uninstall [package that you did not prefer]
+
 ```
 
 ## Serving webpages with the Raspberry Pi
@@ -84,7 +84,7 @@ pi@ixe00:~/helloWorld $ python3 basicserver.py
  * Debugger PIN: 162-573-883
 ```
 From a remote browser, check to make sure your webserver is working.
-[Paridhi, please insert image]
+[Paridhi, please insert screenshot of the helloWorld on your browser!]
 
 ** customize the code enough that the webpage served up is clearly your own, and include a screenshot and any modified code in the lab folder. **
 
@@ -96,13 +96,13 @@ For this exercise, we will set up and run HelloYou the basic Interaction Engine.
 [insert image]
 
 HelloYou has 3 parts:
-1. The Arduino sketch, helloYou.ino that is installed and runs on the Arduino.
-1. The Python code, server.py, that is installed and runs on the Raspberry Pi.
-1. The html file and associated javascript code, index.html and client.js, which is served by the Raspberry Pi server to the client browser, and runs on the client’s computer.
+1. The Arduino sketch, 'helloYou.ino' that is installed and runs on the Arduino.
+1. The Python code, 'server.py', that is installed and runs on the Raspberry Pi.
+1. The html file and associated javascript code, 'index.html' and 'client.js', which is served by the Raspberry Pi server to the client browser, and runs on the client’s computer.
 
 ### Flash the HelloYou Sketch onto the Arduino
 
-Make sure your arduino is connected to your Raspberry Pi with a USB cable. Using the Arduino IDE on the Raspberry Pi, open helloYou/helloYou.ino.
+Make sure your arduino is connected to your Raspberry Pi with a USB cable. Using the Arduino IDE on the Raspberry Pi, open 'helloYou/helloYou.ino'.
 
 Look at the code. How does the Arduino communicate with the Pi when the code is running?
 ** What messages are sent from the Arduino to the Pi? **
@@ -110,11 +110,11 @@ Look at the code. How does the Arduino communicate with the Pi when the code is 
 ** What happens if the Pi sends an unexpected message to the Arduino? **
 ** How fast does the Arduino communicate with the Pi? What would you change to make it send messages less often? **
 
-Compile and flash the helloYou.ino code onto the Arduino.
+Compile and flash the 'helloYou.ino' code onto the Arduino.
 
 ### Run the HelloYou server on the RPi
 
-Using your favorite text editor, open helloYou/server.py.
+Using your favorite text editor, open 'helloYou/server.py'.
 
 Look at the code. What interface does the Pi use to communicate with the Arduino when the code is running?
 What messages are sent from the Pi to the Arduino? 
@@ -134,12 +134,12 @@ pi@ixe00:~/helloYou $ python3 server.py
 Now pull up a web browser on your computer, and look at the webpage being served on the Raspberry Pi on port 5000:
 
 [insert image]
-The browser shows the webpage that we loaded, and is also running the associated client.js file.
+The browser shows the webpage that we loaded, and is also running the associated 'client.js' file.
 
 ## Internet of Cornell Tech Things 
 David, can you help Paridhi get an IP address to do the below?
 
-You will join a network of loosely networked Cornell Tech Things, which use the MQTT to communicate to one other. For the first step in this, we will build a simple client-server between your computer and your Interaction Engine.
+You will join a network of loosely networked Cornell Tech Things, which use the MQTT to communicate to one another. For the first step in this, we will build a simple client-server between your computer and your Interaction Engine.
 
 Set up your Arduino so that it can control an RGB LED and read input from a button.
 
