@@ -27,9 +27,11 @@ These programs are similar, but the above example shows how they differ. Curl do
 We can use this to get data from the internet! Try:
 ```
 $ curl extreme-ip-lookup.com/csv/
+```
 This looks up the information about Pi’s location through the IP address of the local router.
 
 Weather:
+```
 $ curl wttr.in
 $ curl wttr.in/moon
 ```
@@ -42,8 +44,8 @@ $ lynx http://cornell.edu
 ```
 We can also use X windows to view the internet in a more familiar way:
 
-Epiphany browser: $ sudo apt install epiphany
-Midori browser: $ sudo apt install midori
+Epiphany browser: ``` $ sudo apt install epiphany```
+Midori browser: ```$ sudo apt install midori```
 Which one did you like more? Uninstall the other one!
 ```
 $ sudo apt install [package that you did not prefer]
@@ -53,7 +55,7 @@ moo
 ## Serving webpages with the Raspberry Pi
 
 To use the Raspberry Pi as a webserver, we’re going to install a python-based webserver named Flask. This code requires some modules and libraries. At the command line, type the following to install these modules and libraries using pip3.6:
-
+```
 pi@ixe00:~/helloWorld $  sudo pip3.6 install flask
 pi@ixe00:~/helloWorld $  sudo pip3.6 install flask_socketio
 pi@ixe00:~/helloWorld $  sudo pip3.6 install serial
@@ -80,8 +82,12 @@ pi@ixe00:~/helloWorld $ python3 basicserver.py
  * Restarting with stat
  * Debugger is active!
  * Debugger PIN: 162-573-883
+```
+From a remote browser, check to make sure your webserver is working.
+[Paridhi, please insert image]
 
-[insert image]
+** customize the code enough that the webpage served up is clearly your own, and include a screenshot and any modified code in the lab folder. **
+
 
 ## Set up and Run Interaction Engine
 
@@ -115,7 +121,7 @@ What messages are sent from the Pi to the Arduino?
 What messages are expected from the Arduino to the Pi?
 What happens if the Arduino sends an unexpected message to the Pi?
 What part of the code controls what is served when a browser requests a page from the server?
-What messages are sent to the console? When
+What messages are sent to the console? When?
 
 pi@ixe00:~/helloYou $ python3 server.py
  * Serving Flask app "server" (lazy loading)
@@ -130,21 +136,22 @@ Now pull up a web browser on your computer, and look at the webpage being served
 [insert image]
 The browser shows the webpage that we loaded, and is also running the associated client.js file.
 
-## Internet of Cornell Tech Things
+## Internet of Cornell Tech Things 
+David, can you help Paridhi get an IP address to do the below?
 
-You will join a network of loosely networked eCornell Things which use the MQTT to communicate to one other. For the first step in this, we will build a simple client-server between your computer and your Interaction Engine.
+You will join a network of loosely networked Cornell Tech Things, which use the MQTT to communicate to one other. For the first step in this, we will build a simple client-server between your computer and your Interaction Engine.
 
 Set up your Arduino so that it can control an RGB LED and read input from a button.
 
 Now, change the code for your Interaction Engine so that you can set different buttons on a remote webpage that change the color of the RGB LED. Also, set it so that you can press a button to change the background color on the webpage.
 
-Now we will modify our Interaction Engine to send messages to a MQTT server.  
+Now we will modify our Interaction Engine to send messages to a MQTT server/broker.  
 
 When you start your MQTT client, you will specify “your color”. When you press your button, the client will send this color to the MQTT server, and all the other devices on the server will change their LEDs this color. 
 
-Your instructor will give you the address for a MQTT server for the course, and the web addresses for a web camera with an eCornell Thing subscribed to that MQTT server set up in front of it. You should be able to press your button and see the remote LED change to your color. On the remote webpage, you should be able to press a color button and see it show up on your LED.
+We will use test.mosquitto.org, channel IxE for a MQTT server/broker for the course. The TA (this is you, Paridhi!) has set up a web camera with her devices being broadcast, so that you can see if your actions change the LED of her Thing. You should be able to press your button and see the remote LED change to your color. On the remote webpage, you should be able to press a color button and see it show up on your LED.
 
-When everyone in the class is connected to the server, everyone will be able to push their color out to everyone else’s eCornell Things by pressing their own buttons.
+When everyone in the class is connected to the server, everyone will be able to push their color out to everyone else’s Things by pressing their own buttons.
 
 ## OpenCV try out
 
