@@ -6,6 +6,8 @@
 
 3) [Verify that you can have the Pi online](https://github.com/FAR-Lab/Developing-and-Designing-Interactive-Devices/wiki/Lab-06#1-verify-the-pi-is-online) for lab 
 
+4) Download the VNC and XWindows software for your platform (see 
+
 
 # GreetingBot
 
