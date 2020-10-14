@@ -1,6 +1,6 @@
 # Pre-Lab6
 
-1) Review Basic Unix commands. ( You can use this to review, [Basic Linux Commands](https://www.hostinger.com/tutorials/linux-commands)
+1) Review Basic Unix commands. ( You can use this to review, [Basic Linux Commands](https://www.hostinger.com/tutorials/linux-commands/) 
 
 2) Get micro-SD card imaged.
 
