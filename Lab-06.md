@@ -195,7 +195,7 @@ Now try the shellscripts in the ``speechToText`` directory.
 
 These scripts use a program called [``vosk``](https://alphacephei.com/vosk/) to recognize numbers. 
 
-**How do we use ``vosk`` to recognize words and phrases?*** 
+**How do we use ``vosk`` to recognize words and phrases?**
 
 **Include the output of vosk recognizing phrases you taught it to look for.**
 
@@ -280,11 +280,11 @@ With your Pi and Arduino, try out the ``helloPi`` and ``helloArduino`` sketches.
 Flash the Arduino with ``HelloPi.ino``.
 With ``HelloPi.ino`` running on the Arduino, run ``HelloPi.py`` on the Pi using ``$python HelloPi.py``.
 
-** What would you change to make sayHelloPi say something else? **
+**What would you change to make sayHelloPi say something else?**
 
-** How could you make it so that the Pi would only say something if the lights came on in the room? **
+**How could you make it so that the Pi would only say something if the lights came on in the room?**
 
-** How could you make it so that the Pi would say different things based on different sensor values read by the Arduino? **
+**How could you make it so that the Pi would say different things based on different sensor values read by the Arduino?**
 
 Next, try out ``HelloArduino``. First have ``HelloArduino.ino`` listen for messages from ``HelloArduino.py``. Next, use ``morse_code_translator.ino``. What happens differently? 
 
@@ -296,21 +296,19 @@ Program a simple application that understands different basic greetings (for exa
 
 You are free to adapt this assignment to have the agent respond to any other set of vocabulary for any other purpose.
 
-*** Record someone trying out your design ***
+**Record someone trying out your design**
 
 Using a phone or other video device, record someone trying out your GreetingBot. (This does not need to be an advertisement for your ChatBot; it is okay if the person is confused or asks questions or doesn't like it. We like the drama. Do not record someone using the default ChatBot.) Post the video to your README.md page!
 
-*** Submit your code to Github ***
+**Submit your code to Github **
 
 ### Submitting the Code <--Paridhi, can you edit this?
 This project is going to be the submission of this week. You will need to upload the changes you made on the Pi to the GitHub page. To do that you need to follow three simple steps: Stage => Commit => Push! 
-1. Add the files you want to `push` to GitHub. By using the command `git add`. If you changed the `chatServer.js`, for example, type `git add chatServer.js`. Now `chatServer.js` is "staged". You can view the current status of changed and staged files by running the `git status` command.
-1. Now we create a new commit with that staged file. For that we use the `git commit` command like so:
-`git commit -m 'Added new intro message.'`. The -m option allows to add a short message between the `'` signs. It helps you and everyone else keep track of the changes to the file, and the `git commit` command requires it.
-1. The last step is pushing this commit to GitHub. Type `git push` to contact GitHub and upload your changes to your repository.
+
+[process to upload](https://docs.github.com/en/free-pro-team@latest/github/managing-files-in-a-repository/adding-a-file-to-a-repository-using-the-command-line)
+
 
 You might be required to login in the terminal to your GitHub account. For more details on how the Git commands work or what other commands are available checkout this [cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf).  
-
 
 
 #### Pro-tips and other commands
