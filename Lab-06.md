@@ -281,7 +281,9 @@ Flash the Arduino with ``HelloPi.ino``.
 With ``HelloPi.ino`` running on the Arduino, run ``HelloPi.py`` on the Pi using ``$python HelloPi.py``.
 
 *** What would you change to make sayHelloPi say something else? ***
+
 *** How could you make it so that the Pi would only say something if the lights came on in the room? ***
+
 *** How could you make it so that the Pi would say different things based on different sensor values read by the Arduino? ***
 
 Next, try out ``HelloArduino``. First have ``HelloArduino.ino`` listen for messages from ``HelloArduino.py``. Next, use ``morse_code_translator.ino``. What happens differently? 
