@@ -2,7 +2,8 @@
 
 1) Review Basic Unix commands. You can use this to review, [Basic Linux Commands](https://www.hostinger.com/tutorials/linux-commands) 
 
-2) Get micro-SD card imaged.
+2) Get micro-SD card imaged. ( The instructions are mentioned below under "Preparing your Raspberry pi" )
+
 
 # GreetingBot
 
@@ -13,6 +14,8 @@ In this lab, we will use a Raspberry Pi to create a GreetingBot!
 ### Preparing your Raspberry Pi
 
 * Download the Interactive-Device-Design-2020 disk image to your laptop hard drive. This is 3 GB, so it might take a while.
+                here:https://www.dropbox.com/sh/2jt06jka7lg5z70/AAB6XnRWWais0wP5bOZ93upSa?dl=0
+
 
 * Use [Etcher](https://www.balena.io/etcher/) to flash this image to your microSD card.
 
