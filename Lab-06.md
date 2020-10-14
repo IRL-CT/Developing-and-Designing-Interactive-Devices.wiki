@@ -44,8 +44,6 @@ We will [ssh](https://en.wikipedia.org/wiki/Secure_Shell) into the system so tha
 
 **Record the IP address and the MAC address for the RPi. ** 
 
-SUGGESTION : ASK STUDENTS TO RECORD IT IN THEIR REPOS. ( FOR FUTURE REFERENCE ) - INCLUDE SCREENSHOT OF LOGGING-IN PROCESS.
-
 
 In the following section, we will refer to your IP address with the name `$Address`. Whenever you see this, replace the text (`$Address`) with the IP address you found on Fing.
 
