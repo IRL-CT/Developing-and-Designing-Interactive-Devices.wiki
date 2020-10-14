@@ -136,9 +136,9 @@ Write it down somewhere, because we don't know how to recover lost passwords on 
 ### Enable X Windows
 We will want to enable X windows usage on the Raspberry Pi. (Should this not work see below for instructions on how to use VNC)
 
-On the Mac, please install XQuartz.
+On the Mac, please install [XQuartz](https://www.xquartz.org).
 
-On the PC, please install XMing.
+On the PC, please install [XMing](https://sourceforge.net/projects/xming/).
 
 To enable XWindows to open with the Pi, we need to log into the Pi with the -X flag to enable xwindows forwarding:
 ```shell
