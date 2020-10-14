@@ -208,15 +208,15 @@ These scripts use a program called [``vosk``](https://alphacephei.com/vosk/) to 
 Try running multiple programs at the same time using the ‘&’ to make each process a background process:
 ```shell
 pi@ixe00:~ $ cd python_games/
-pi@ixe00:~/python_games $ python wormy.py &
+pi@ixe00:~/python_games $ python2 wormy.py &
 [1] 2851
-pi@ixe00:~/python_games $ python drawing.py &
+pi@ixe00:~/python_games $ python2 drawing.py &
 [2] 2856
 pi@ixe00:~/python_games $ 
 ```
 Make the last background process a foreground process with ‘fg’”
 ```shell
-pi@ixe00:~/python_games $ python drawing.py &
+pi@ixe00:~/python_games $ python2 drawing.py &
 [1] 2879
 pi@ixe00:~/python_games $ fg
 python drawing.py
@@ -227,9 +227,9 @@ One a process is in the foreground, it is possible to end it by typing Ctrl-c.
 Sometimes, we want to push a process to the background after we’ve started it. Here is how to do that:
 
 ```shell
-pi@ixe00:~/python_games $ python drawing.py
+pi@ixe00:~/python_games $ python2 drawing.py
 ^Z
-[1]+  Stopped                 python drawing.py
+[1]+  Stopped                 python2 drawing.py
 pi@ixe00:~/python_games $ bg
 [1]+ python drawing.py &
 pi@ixe00:~/python_games $ 
@@ -238,7 +238,7 @@ pi@ixe00:~/python_games $
 Also, it is possible to kill background processes through their process ids. We highlight where you can look for that process id:
 
 ```shell
-pi@ixe00:~/python_games $ python drawing.py &
+pi@ixe00:~/python_games $ python2 drawing.py &
 [1] 2894
 pi@ixe00:~/python_games $ ps -x
   PID TTY      STAT   TIME COMMAND
@@ -252,7 +252,7 @@ pi@ixe00:~/python_games $ ps -x
  2907 pts/0    R+     0:00 ps -x
 pi@ixe00:~/python_games $ kill -9 2894
 pi@ixe00:~/python_games $ 
-[1]+  Killed                  python drawing.py
+[1]+  Killed                  python2 drawing.py
 pi@ixe00:~/python_games $ 
 ```
 
