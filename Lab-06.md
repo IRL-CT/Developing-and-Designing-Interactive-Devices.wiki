@@ -300,7 +300,7 @@ You are free to adapt this assignment to have the agent respond to any other set
 
 Using a phone or other video device, record someone trying out your GreetingBot. (This does not need to be an advertisement for your ChatBot; it is okay if the person is confused or asks questions or doesn't like it. We like the drama. Do not record someone using the default ChatBot.) Post the video to your README.md page!
 
-**Submit your code to Github **
+**Submit your code to Github**
 
 This project is going to be the submission of this week. You will need to upload the changes you made on the Pi to the GitHub page. To do that you need to follow three simple steps: Stage => Commit => Push! 
 
