@@ -8,7 +8,7 @@
 
 3) [Verify that you can have the Pi online](https://github.com/FAR-Lab/Developing-and-Designing-Interactive-Devices/wiki/Lab-06#1-verify-the-pi-is-online) for lab 
 
-4) Download the [VNC](https://www.realvnc.com/en/connect/download/viewer/) and XWindows ([Xquartz](https://www.xquartz.org) or [Xming](https://sourceforge.net/projects/xming/) software for your laptop platform 
+4) Download the [VNC](https://www.realvnc.com/en/connect/download/viewer/) and XWindows ([Xquartz](https://www.xquartz.org) or [Xming](https://sourceforge.net/projects/xming/)) software for your laptop platform 
 
 
 # GreetingBot
