@@ -4,6 +4,8 @@
 
 2) Download and burn the IxE disk image to your microSD card. ( The instructions are mentioned below under "[Preparing your Raspberry Pi](https://github.com/FAR-Lab/Developing-and-Designing-Interactive-Devices/wiki/Lab-06#preparing-your-raspberry-pi)" )
 
+3) [Verify that you can have the Pi online](https://github.com/FAR-Lab/Developing-and-Designing-Interactive-Devices/wiki/Lab-06#1-verify-the-pi-is-online) for lab 
+
 
 # GreetingBot
 
