@@ -2,7 +2,7 @@
 
 1) Review Basic Unix commands. You can use this to review, [Basic Linux Commands](https://www.hostinger.com/tutorials/linux-commands) 
 
-2) Download and burn the IxE disk image to your microSD card. ( The instructions are mentioned below under "Preparing your Raspberry pi" )
+2) Download and burn the IxE disk image to your microSD card. ( The instructions are mentioned below under "[Preparing your Raspberry pi](https://github.com/FAR-Lab/Developing-and-Designing-Interactive-Devices/wiki/Lab-06#preparing-your-raspberry-pi)" )
 
 
 # GreetingBot
