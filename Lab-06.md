@@ -165,7 +165,7 @@ At that point the normal RPI desktop should appear and you can start and stop pr
 Including Arduino, and terminals to run python programs.
 The image below shows where to find the terminal and how to run one of the object recognition examples. 
 
-**Make sure to plug your camera if you try this. **
+**Make sure to plug your camera if you try this.***
 
 ![](images/VNC4.png)
 
