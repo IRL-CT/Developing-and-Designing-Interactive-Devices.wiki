@@ -121,7 +121,7 @@ What part of the code controls what is served when a browser requests a page fro
 What messages are sent to the console? When?
 
 ```
-pi@ixe00:~/helloYou $ python3 server.py
+pi@ixe00:~/helloYou $ python server.py
  * Serving Flask app "server" (lazy loading)
  * Environment: production
    WARNING: This is a development server. Do not use it in a production deployment.
