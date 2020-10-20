@@ -56,9 +56,9 @@ $ sudo apt uninstall [package that you did not prefer]
 
 To use the Raspberry Pi as a webserver, we’re going to install a python-based webserver named Flask. This code requires some modules and libraries. At the command line, type the following to install these modules and libraries using pip3.6:
 ```
-pi@ixe00:~/helloWorld $  sudo pip3.6 install flask
-pi@ixe00:~/helloWorld $  sudo pip3.6 install flask_socketio
-pi@ixe00:~/helloWorld $  sudo pip3.6 install serial
+pi@ixe00:~/helloWorld $  pip install flask
+pi@ixe00:~/helloWorld $  pip install flask_socketio
+pi@ixe00:~/helloWorld $  pip install serial
 pi@ixe00:~/helloWorld $ cat basicserver.py
 from flask import Flask
 
