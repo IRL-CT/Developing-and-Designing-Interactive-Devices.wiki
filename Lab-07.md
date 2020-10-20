@@ -111,10 +111,10 @@ pi@ixe00:~/helloWorld $ python basicserver.py
  * Debugger PIN: 162-573-883
 ```
 From a remote browser, check to make sure your webserver is working.
-[Paridhi, please insert screenshot of the helloWorld on your browser!]
 
 ** customize the code enough that the webpage served up is clearly your own, and include a screenshot and any modified code in the lab folder. **
 
+![](images/Screen Shot 2020-10-20 at 7.39.12 PM.png)
 
 ## Set up and Run Interaction Engine
 
