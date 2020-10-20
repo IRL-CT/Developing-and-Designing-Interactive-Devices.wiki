@@ -167,7 +167,7 @@ The browser shows the webpage that we loaded, and is also running the associated
 ## Internet of Cornell Tech Things 
 David, can you help Paridhi get an IP address to do the below?
 
-You will join a network of loosely networked Cornell Tech Things, which use the MQTT to communicate to one another. For the first step in this, we will build a simple client-server between your computer and your Interaction Engine.
+You will join a network of loosely networked Cornell Tech Things, which use the MQTT to communicate to one another. For the first step in this, we will build a simple client-server between your computer and your Interaction Engine. (Use the HelloThere and HelloFromHere code samples to do this!)
 
 Set up your Arduino so that it can control an RGB LED and read input from a button.
 
