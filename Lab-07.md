@@ -69,7 +69,7 @@ if __name__ == '__main__':
     app.run(debug=True, host='0.0.0.0')
 
 
-pi@ixe00:~/helloWorld $ python3 basicserver.py
+pi@ixe00:~/helloWorld $ python basicserver.py
  * Serving Flask app "basicserver" (lazy loading)
  * Environment: production
    WARNING: This is a development server. Do not use it in a production deployment.
