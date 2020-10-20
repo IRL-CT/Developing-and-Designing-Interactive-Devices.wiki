@@ -114,7 +114,7 @@ From a remote browser, check to make sure your webserver is working.
 
 ** customize the code enough that the webpage served up is clearly your own, and include a screenshot and any modified code in the lab folder. **
 
-<img src="https://github.com/FAR-Lab/Developing-and-Designing-Interactive-Devices/blob/2020Fall/images/Screen%20Shot%202020-10-20%20at%207.39.12%20PM.png" width="200px">
+<img src="https://github.com/FAR-Lab/Developing-and-Designing-Interactive-Devices/blob/2020Fall/images/Screen%20Shot%202020-10-20%20at%207.39.12%20PM.png" width="800px">
 
 ## Set up and Run Interaction Engine
 
