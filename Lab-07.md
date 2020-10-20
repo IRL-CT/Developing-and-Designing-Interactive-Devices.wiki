@@ -147,13 +147,44 @@ Now we will modify our Interaction Engine to send messages to a MQTT server/brok
 
 When you start your MQTT client, you will specify “your color”. When you press your button, the client will send this color to the MQTT server, and all the other devices on the server will change their LEDs this color. 
 
-We will use test.mosquitto.org, channel IxE for a MQTT server/broker for the course. The TA (this is you, Paridhi!) has set up a web camera with her devices being broadcast, so that you can see if your actions change the LED of her Thing. You should be able to press your button and see the remote LED change to your color. On the remote webpage, you should be able to press a color button and see it show up on your LED.
+We will use test.mosquitto.org, channel IxE for a MQTT server/broker for the course. The TA (this is you, Paridhi!) has set up a web camera with her devices being broadcast so that you can see if your actions change the LED of her Thing. You should be able to press your button and see the remote LED change to your color. On the remote webpage, you should be able to press a color button and see it show up on your LED.
 
 When everyone in the class is connected to the server, everyone will be able to push their color out to everyone else’s Things by pressing their own buttons.
 
 ## OpenCV try out
 
-David, can you add instructions to try out the open CV demos?
+We included 4 standard OpenCV examples in the IxE.  These examples include contour(blob) detection, face detection with the ``Haarcascade``, flow detection(a type of keypoint tracking), and standard object detection with the [Yolo](https://pjreddie.com/darknet/yolo/) darknet. 
+
+Most examples can be run with a screen (I.e. VNC or ssh -X or with an HDMI monitor), or with just the terminal. The examples are separated out into different folders. Each folder contains a ```HowToUse.md``` file, which explains how to run the python example. 
+
+```shell
+pi@ixe00:~/openCV-examples $ tree -l
+.
+├── contours-detection
+│   ├── contours.py
+│   └── HowToUse.md
+├── data
+│   ├── slow_traffic_small.mp4
+│   └── test.jpg
+├── face-detection
+│   ├── face-detection.py
+│   ├── faces_detected.jpg
+│   ├── haarcascade_eye_tree_eyeglasses.xml
+│   ├── haarcascade_eye.xml
+│   ├── haarcascade_frontalface_alt.xml
+│   ├── haarcascade_frontalface_default.xml
+│   └── HowToUse.md
+├── flow-detection
+│   ├── flow.png
+│   ├── HowToUse.md
+│   └── optical_flow.py
+└── object-detection
+    ├── detected_out.jpg
+    ├── detect.py
+    ├── frozen_inference_graph.pb
+    ├── HowToUse.md
+    └── ssd_mobilenet_v2_coco_2018_03_29.pbtxt
+```
 
 ## Video doorbell
 
