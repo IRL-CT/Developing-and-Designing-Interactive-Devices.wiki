@@ -175,7 +175,7 @@ You will join a network of loosely networked Cornell Tech Things, which use the 
 
 Set up your Arduino so that it can control an RGB LED and read input from a button.
 
-Now, change the code for your Interaction Engine so that you can set different buttons on a remote webpage that change the color of the RGB LED. Also, set it so that you can press a button to change the background color on the webpage.
+Now, change the code for your Interaction Engine so that you can set different buttons on a remote webpage that change the color of the RGB LED. Also, set it so that you can press a button to change the background color on the webpage. (Again, the ``HelloThere`` and ``HelloFromHere`` code samples show you how to communicate with a MQTT server. Merge the code from those samples into your interaction engine code to control the light and to send messages based on the button press.)
 
 Now we will modify our Interaction Engine to send messages to a MQTT server/broker.  
 
