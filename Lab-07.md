@@ -84,7 +84,7 @@ $ sudo apt uninstall [package that you did not prefer]
 
 ## Serving webpages with the Raspberry Pi
 
-To use the Raspberry Pi as a webserver, we’re going to install a python-based webserver named Flask. This code requires some modules and libraries. At the command line, type the following to install these modules and libraries using pip3.6:
+To use the Raspberry Pi as a webserver, we’re going to install a python-based webserver named Flask.:
 ```shell
 pi@ixe00:~/helloWorld $ cat basicserver.py
 from flask import Flask
