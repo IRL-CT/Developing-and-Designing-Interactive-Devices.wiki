@@ -165,11 +165,9 @@ Now pull up a web browser on your computer, and look at the webpage being served
 
 <img src="https://github.com/FAR-Lab/Developing-and-Designing-Interactive-Devices/blob/2020Fall/images/Screen%20Shot%202020-10-20%20at%208.33.33%20PM.png" width="800px">
 
-[Paridhi and David, can you insert image?]
 The browser shows the webpage that we loaded, and is also running the associated `client.js` file.
 
 ## Internet of Cornell Tech Things 
-David, can you help Paridhi get an IP address to do the below?
 
 You will join a network of loosely networked Cornell Tech Things, which use the MQTT to communicate to one another. For the first step in this, we will build a simple client-server between your computer and your Interaction Engine. (Use the ``HelloThere`` and ``HelloFromHere`` code samples to do this!)
 
