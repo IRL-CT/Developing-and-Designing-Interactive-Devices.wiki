@@ -163,7 +163,7 @@ Now pull up a web browser on your computer, and look at the webpage being served
 
 <img src="https://github.com/FAR-Lab/Developing-and-Designing-Interactive-Devices/blob/2020Fall/images/Screen%20Shot%202020-10-20%20at%208.05.39%20PM.png" width="800px">
 
-<https://github.com/FAR-Lab/Developing-and-Designing-Interactive-Devices/blob/2020Fall/images/Screen%20Shot%202020-10-20%20at%208.33.33%20PM.png width="800px">
+<https://github.com/FAR-Lab/Developing-and-Designing-Interactive-Devices/blob/2020Fall/images/Screen%20Shot%202020-10-20%20at%208.33.33%20PM.png" width="800px">
 
 [Paridhi and David, can you insert image?]
 The browser shows the webpage that we loaded, and is also running the associated `client.js` file.
