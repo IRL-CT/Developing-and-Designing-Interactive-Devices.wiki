@@ -191,8 +191,8 @@ When everyone in the class is connected to the server, everyone will be able to 
 Technical specification:
 ```
 MQTT_boker: mqtt.eclipse.org 
-topic: ixe/
-acceptable messages: 'red' || 'green' || 'blue' (more to be added later)
+Topic: ixe/
+Acceptable messages (string): 'red' || 'green' || 'blue' (more to be added later)
 ```
 
 
