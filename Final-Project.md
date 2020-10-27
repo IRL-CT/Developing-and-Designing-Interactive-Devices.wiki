@@ -2,19 +2,19 @@
 
 [Here is a list of good final projects from previous classes.](Previous-Final-Projects)
 
-[Project Madness](#project-madness) - October 31
+[Project Pitches](#project-pitches) - October 29
  
-[Project prototype fair](#paper-prototype) - November 7
+[Project prototype fair](#paper-prototype) - November 5
 
 Team project presentations - November 14
 
-Project check-in - November 21
+Project check-in - November 19
 
-Project check-off - December 5
+Project check-off - December 3
 
-[Project Presentations](#presentation) - ~~December 10~~ December 9 6:30-7:45pm in Tata 141/151
+[Project Presentations](#presentation) - December 8
 
-[Documentation due](#documentation) - December 13
+[Documentation due](#documentation) - December 11
  
 ## Objective
 
@@ -33,13 +33,13 @@ To this end, you will:
 
 4. Also, you are expected to do enough project planning hoping that all the different aspects of the design will miraculously come together just in time for the final presentations.
 
-## Project Madness
+## Project Pitches
 
-For October 31, you should prepare a short (we have 50-ish people in the class! so ~1 minute) pitch/sketch/skit of your provisional project idea. The teaching team will suspend judgement of all ideas and provide guidance for scoping the project afterwards, via Discord. The main point of this madness pitch is to recruit like-minded or interested collaborators, so the teaching team fully expects most of the ideas presented here to be abandoned or substantively changed.
+For the project pitch, you should prepare a short pitch/sketch/skit of your provisional project idea. ~~The teaching team will suspend judgement of all ideas and provide guidance for scoping the project afterwards, via Discord.~~ The main point of this pitch is to recruit like-minded or interested collaborators; the teaching team fully expects most of the ideas presented here to be abandoned or substantively changed.
 
 ## Paper Prototype
 
-For the paper prototype fair on November 7, you should bring a paper prototype of your project to class.
+For the paper prototype fair, you should bring a paper prototype of your project to class.
 
 In addition, we expect you to have a GitHub repository for your final project, and to have this listed and linked to the course Github Readme.md. In your project's README.md file, you should list:
 
@@ -51,9 +51,7 @@ In addition, we expect you to have a GitHub repository for your final project, a
 
 ## Presentation
 
-We will be having in-class progress presentations on November 14th; please plan on presenting a functional prototype and a list of what remains to be done on that date.
-
-Functional check off will be done December 5th.
+We will be having in-class progress presentations; please plan on presenting a functional prototype and a list of what remains to be done on that date.
  
 For final presentations on December 10th, do think ahead about what you might need (poster, power cords, speakers, a backdrop to set the scenario of use, etc.) to quickly convey the merits of your design to passersby!
  
