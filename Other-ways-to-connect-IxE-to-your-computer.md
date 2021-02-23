@@ -101,7 +101,7 @@ network={
 
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 network={
-    ssid="DeviceFarmSetup"
+    ssid="DeviceFarm"
     psk="device@theFarm"
     key_mgmt=WPA-PSK
 }
