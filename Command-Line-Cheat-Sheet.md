@@ -6,3 +6,8 @@
 
 **Node** - similar to the python command, BUT it executes javascript programs INSTEAD. ``node example.js``
 
+**sudo raspi-config** - check on VNC and other settings
+
+**ifconfig** to see your IP address (127.0.0.1 is localhost)
+
+**sudo reboot** turn off and on pi
