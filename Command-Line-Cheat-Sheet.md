@@ -11,3 +11,7 @@
 **ifconfig** to see your IP address (127.0.0.1 is localhost)
 
 **sudo reboot** turn off and on pi
+
+**sudo apt install realvnc-vnc-server realvnc-vnc-viewer** - installing vnc
+
+**ssh pi@___.__.__._** - enter your ip address of your pi here
