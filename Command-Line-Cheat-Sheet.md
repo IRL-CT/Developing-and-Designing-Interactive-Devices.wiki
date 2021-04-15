@@ -16,4 +16,9 @@
 
 **ssh pi@___.__.__._** - enter your ip address of your pi here
 
+**bluetoothctl** enters the bluetooth scanning
+
 **paired-devices** check bluetooth devices currently connected
+
+**ctrl d** quits bluetoothctl
+
