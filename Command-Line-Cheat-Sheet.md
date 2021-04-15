@@ -15,3 +15,5 @@
 **sudo apt install realvnc-vnc-server realvnc-vnc-viewer** - installing vnc
 
 **ssh pi@___.__.__._** - enter your ip address of your pi here
+
+**paired-devices** check bluetooth devices currently connected
