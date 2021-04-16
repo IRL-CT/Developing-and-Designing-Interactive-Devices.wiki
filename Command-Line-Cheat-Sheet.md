@@ -22,12 +22,13 @@
 
 **ctrl d** quits bluetoothctl
 
-pwd - print working directory, tells us where on the computer we are
-ls - list the things in the current directory.
-cd - change directory. This lets you move to another folder on your machine.
-mkdir - make directory. You can create directories with this command
-cp - copy a file. You can copy from one place to any other place
-mv - move a file, also used to rename a file
-rm - delete a file. To delete a folder you need the recursive flag rm -r [folder]
-cat - view a file
-nano - this is a text editor (there are many) that will let you edit files in terminal.
+**pwd** - print working directory, tells us where on the computer we are
+**ls** - list the things in the current directory.
+**cd** - change directory. This lets you move to another folder on your machine.
+**mkdir** - make directory. You can create directories with this command
+**cp** - copy a file. You can copy from one place to any other place
+**mv** - move a file, also used to rename a file
+**rm** - delete a file. To delete a folder you need the recursive flag rm -r [folder]
+**nano** - this is a text editor (there are many) that will let you edit files in terminal.
+
+**arp -a** - gives ip addresses on the network
