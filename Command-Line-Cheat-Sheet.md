@@ -32,3 +32,9 @@
 **nano** - this is a text editor (there are many) that will let you edit files in terminal.
 
 **arp -a** - gives ip addresses on the network
+
+**curl** - is a command line tool to transfer data to or from a server, using any of the supported protocols (HTTP, FTP, IMAP, POP3, SCP, SFTP, SMTP, TFTP, TELNET, LDAP or FILE)
+
+**The chmod** -(change mode) command protects files and directories from unauthorized access in the filesystem by setting access permissions.
+
+**wget** - downloads a file on a webpage
